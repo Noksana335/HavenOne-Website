@@ -48,7 +48,7 @@ export default function About() {
                   letterSpacing: '0.06em',
                 }}
               >
-                PLACEHOLDER COPY — Update with Haven One's real story
+               
               </p>
               <h2
                 className="font-display mb-6"
