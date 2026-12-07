@@ -1,0 +1,226 @@
+# Cursor Build Prompt — Haven One Storefront Website
+
+> Copy everything below into Cursor's agent chat as a single prompt.
+
+---
+
+You are building a static, multi-page storefront website for **Haven One**, a small South African home-appliance brand. This site is NOT a transactional e-commerce store — there is no cart, no payment gateway, and no sign-up/login system. Its job is to present Haven One as a real, trustworthy, well-run business: a home for the brand that a marketplace partner (Takealot) or a curious customer can visit to understand who Haven One is, what it sells, and how to reach it.
+
+## 1. Business context
+
+- **Brand name:** Haven One
+- **What it sells:** hot water bottles, flasks, blenders, electric blankets, rechargeable lights — home-comfort essentials.
+- **Currently in stock:** hot water bottles, flasks, rechargeable lights.
+- **Not yet available:** blenders, electric blankets. These must still appear on the site (so the catalogue looks complete and ambitious) but clearly marked as **"Coming Soon"** — muted styling, no price, no hover interaction, not clickable.
+- **Sales channel:** products are sold through Haven One's Takealot storefront, not directly on this website. Where relevant, link out to Takealot rather than building any checkout.
+- Treat all business specifics you don't have (physical address, phone number, email, registration/VAT number, social handles) as **placeholders** — wrap them clearly, e.g. `[HAVEN ONE EMAIL]`, `[HAVEN ONE PHONE]`, `[HAVEN ONE ADDRESS]`, `[TAKEALOT STOREFRONT URL]`, so they're easy to find and swap later. Do not invent fake specifics and present them as real.
+
+## 2. Tech stack
+
+Use plain **HTML5 + CSS3 + vanilla JavaScript**. No framework, no build step, no backend.
+- Reasons: the site is static content only, it needs to be simple for a non-developer to maintain, and it should be trivially deployable as static files (Netlify, Vercel, GitHub Pages, or any basic host).
+- One shared stylesheet and one shared script, linked from every page. No inline styles.
+- No forms that "submit" anywhere — there is no backend to receive them. The contact page uses `mailto:`/`tel:` links instead of a form handler (see §6).
+
+## 3. Design direction (do not default to generic AI-template styling)
+
+Do not reach for the default "warm cream background + terracotta accent" look, or a stark near-black-with-neon-accent look, or a hairline-rule broadsheet layout. Build this specific system instead:
+
+**Concept:** "The glow of a haven" — Haven One's products (hot water bottles, blankets, warm flasks, rechargeable lights) are all about the small warmth someone creates for themselves at home, especially after dark. The site should feel like dusk settling into a warmly lit room, not a generic lifestyle-brand cream page.
+
+**Color tokens:**
+- `--ink` `#1C2B2C` — deep blue-charcoal, used for header/footer and dark sections (the "dusk")
+- `--parchment` `#EFE6D8` — warm oat/parchment, main content background
+- `--paper` `#FAF7F1` — slightly lighter card background, sits on top of parchment
+- `--ember` `#C97C4B` — muted copper accent, used sparingly for CTAs, links, and the hover "glow" (the warmth)
+- `--sage` `#7A8B76` — quiet muted green, used only for "Coming Soon" badges and small secondary accents
+- `--charcoal-text` `#2A2622` — primary body text
+
+**Typography:**
+- Display/headings: a warm, slightly characterful humanist serif (e.g. **Fraunces**) — used at large sizes for headlines only, set with restraint.
+- Body: a clean humanist sans (e.g. **Inter** or **Public Sans**) for all paragraph and UI text.
+- Small labels/eyebrows ("IN STOCK", "COMING SOON", nav items): the same sans, uppercase, letter-spacing ~0.08em, small size.
+- Load both via Google Fonts `<link>` tags.
+
+**Layout concept for the homepage hero:** not a centered big-stat block. Split layout: left side is a large serif headline plus one short sentence of copy and a single CTA; right side is a warm photographic or soft-gradient "glow" panel (a radial gradient in `--ember` fading into `--ink` works well as a placeholder if no photography exists yet). Below the hero, a horizontal strip titled "In your haven tonight" showing the three in-stock products.
+
+**Signature element:** the product-card hover interaction (below) IS the signature moment — it should feel like switching on one of Haven One's own rechargeable lights. Beyond that, keep the rest of the design quiet and disciplined: generous whitespace, no more than one accent color doing work per screen, minimal shadows.
+
+**Motion:** the only animation should be the hover crossfade and gentle fade-ins on scroll for section headings. Nothing more. Respect `prefers-reduced-motion` by disabling/shortening transitions for users who request it.
+
+**Accessibility floor:** semantic HTML landmarks (`header`, `nav`, `main`, `footer`), visible keyboard focus states on every interactive element, real `alt` text on every image, sufficient color contrast (check `--ember` on `--parchment` for text use — use it for large text/buttons, not small body copy), responsive down to a 360px-wide mobile screen.
+
+## 4. Site structure
+
+Build these pages, all linked from a shared header nav and footer:
+
+1. **Home** (`index.html`) — hero, "In your haven tonight" product strip (3 in-stock items), a short brand promise section, a "More on the way" teaser for the coming-soon items, and a footer with contact basics.
+2. **About Us** (`about.html`) — the Haven One story (write warm, plain-spoken placeholder copy about a small SA business focused on everyday home comfort — mark it clearly as placeholder copy for the user to personalize), what the brand stands for, and a note about selling via Takealot.
+3. **Products** (`products.html`) — two clearly separated sections:
+   - **Available Now**: hot water bottles, flasks, rechargeable lights — each a card with the hover-fade effect, name, one-line description, and a "View on Takealot" button linking to `[TAKEALOT STOREFRONT URL]`.
+   - **Coming Soon**: blenders, electric blankets — visually muted (lower contrast/grayscale image treatment), a `--sage` "Coming Soon" badge, no hover effect, no button.
+4. **Contact Us** (`contact.html`) — business email, phone, and physical location as placeholders, `mailto:`/`tel:` links, and social links if applicable. No contact form that pretends to submit; if a form is included for aesthetics, it must clearly be non-functional or use a `mailto:` action.
+5. **FAQ** (`faq.html`) — plain-language answers to likely questions: where to actually buy (Takealot), shipping/delivery (handled by Takealot), returns process, whether Haven One ships internationally, warranty basics. Write reasonable placeholder answers and mark anything the user needs to confirm.
+6. **Returns & Exchanges** (`returns.html`) — explain that purchases are fulfilled through Takealot and are covered by Takealot's return policy, plus any additional commitment Haven One wants to make. Mark specifics as placeholders.
+7. **Privacy Policy** (`privacy.html`) — a POPIA-aligned (South Africa's Protection of Personal Information Act) placeholder policy: what data is collected (likely minimal, since there's no account system — analytics/cookies at most), how it's used, contact for data queries. Clearly labelled as a template that should be reviewed before publishing.
+8. **Terms & Conditions** (`terms.html`) — general website-use terms placeholder (not sale terms, since sales happen on Takealot): acceptable use, intellectual property, disclaimer, governing law (South Africa).
+
+## 5. Product data & the "Coming Soon" state
+
+Model products as a simple JS array (in `js/main.js` or a separate `js/products.js`) so the products page and homepage strip can be generated from one source of truth:
+
+```js
+const PRODUCTS = [
+  {
+    id: "hot-water-bottle",
+    name: "Hot Water Bottle",
+    blurb: "Classic warmth for cold nights.",
+    imagePrimary: "images/products/hot-water-bottle-1.jpg",
+    imageHover: "images/products/hot-water-bottle-2.jpg",
+    status: "available"
+  },
+  {
+    id: "flask",
+    name: "Flask",
+    blurb: "Keeps drinks hot or cold, hours on end.",
+    imagePrimary: "images/products/flask-1.jpg",
+    imageHover: "images/products/flask-2.jpg",
+    status: "available"
+  },
+  {
+    id: "rechargeable-light",
+    name: "Rechargeable Light",
+    blurb: "Cordless glow, wherever you need it.",
+    imagePrimary: "images/products/rechargeable-light-1.jpg",
+    imageHover: "images/products/rechargeable-light-2.jpg",
+    status: "available"
+  },
+  {
+    id: "blender",
+    name: "Blender",
+    blurb: "Coming soon.",
+    imagePrimary: "images/products/blender-placeholder.jpg",
+    imageHover: null,
+    status: "coming-soon"
+  },
+  {
+    id: "electric-blanket",
+    name: "Electric Blanket",
+    blurb: "Coming soon.",
+    imagePrimary: "images/products/electric-blanket-placeholder.jpg",
+    imageHover: null,
+    status: "coming-soon"
+  }
+];
+```
+
+Render cards from this array on both `index.html` (available items only) and `products.html` (both groups). Use placeholder/stock-style images for now (any consistent-aspect-ratio square images) and note in a code comment exactly where the user should drop in real product photography.
+
+## 6. The image hover-fade effect (required feature)
+
+Every **available** product card must show a second product photo fading in on hover — e.g. hovering a hot water bottle shows it from another angle or in use. Implement it in pure CSS, no JS needed for the effect itself:
+
+```html
+<div class="product-card">
+  <div class="product-image-wrap">
+    <img class="primary" src="images/products/hot-water-bottle-1.jpg" alt="Haven One hot water bottle">
+    <img class="secondary" src="images/products/hot-water-bottle-2.jpg" alt="" aria-hidden="true">
+  </div>
+  <h3>Hot Water Bottle</h3>
+  <p>Classic warmth for cold nights.</p>
+  <a class="btn" href="[TAKEALOT STOREFRONT URL]">View on Takealot</a>
+</div>
+```
+
+```css
+.product-image-wrap {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--paper);
+}
+.product-image-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.product-image-wrap img.secondary {
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+.product-card:hover .product-image-wrap img.secondary,
+.product-card:focus-within .product-image-wrap img.secondary {
+  opacity: 1;
+}
+.product-card:hover .product-image-wrap,
+.product-card:focus-within .product-image-wrap {
+  box-shadow: 0 0 40px -8px var(--ember);
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-image-wrap img.secondary { transition: none; }
+}
+```
+
+Notes:
+- Use `:focus-within` alongside `:hover` so keyboard users get the same effect when they tab to the card's link.
+- The soft `--ember`-colored glow on hover is the "signature" touch tying the interaction back to the rechargeable-light concept — keep it subtle.
+- Touch devices don't have true hover; that's acceptable for this basic site — the primary image displays normally and the effect is a bonus for desktop/trackpad visitors. Do not build a tap-to-toggle workaround unless the user asks for it later.
+- **Coming Soon** cards get no `.secondary` image and no hover glow — keep them visually quiet (lower opacity or a grayscale filter on the single image).
+
+## 7. Header, footer & navigation
+
+- Sticky header, `--ink` background, `--parchment` text, wordmark "Haven One" set in the display serif, nav links to Home / About Us / Products / FAQ / Contact.
+- Footer (also `--ink`): sitemap links, placeholder contact details, placeholder social links, links to Privacy Policy / Terms & Conditions / Returns & Exchanges, and a small line noting products are sold via Haven One's Takealot storefront.
+- Mobile nav collapses into a simple hamburger menu (vanilla JS toggle, no external menu library needed).
+
+## 8. File structure
+
+```
+haven-one/
+├── index.html
+├── about.html
+├── products.html
+├── contact.html
+├── faq.html
+├── returns.html
+├── privacy.html
+├── terms.html
+├── css/
+│   └── styles.css
+├── js/
+│   ├── main.js
+│   └── products.js
+├── images/
+│   ├── products/
+│   │   ├── hot-water-bottle-1.jpg
+│   │   ├── hot-water-bottle-2.jpg
+│   │   ├── flask-1.jpg
+│   │   ├── flask-2.jpg
+│   │   ├── rechargeable-light-1.jpg
+│   │   ├── rechargeable-light-2.jpg
+│   │   ├── blender-placeholder.jpg
+│   │   └── electric-blanket-placeholder.jpg
+│   └── brand/
+│       └── logo.svg
+├── favicon.ico
+└── README.md
+```
+
+Since there's no real logo yet, build a simple text-based wordmark (the "Haven One" name set in the display serif, in an SVG) as a placeholder, and note in `README.md` exactly where to swap in a real logo file later.
+
+## 9. README
+
+Write a short `README.md` explaining: how to preview the site locally (e.g. `npx serve .` or opening `index.html` directly), where all placeholder content/images live and needs replacing, and how to deploy the static files (Netlify drag-and-drop, Vercel, or GitHub Pages) once it's ready to go live.
+
+## 10. Build checklist (self-verify before finishing)
+
+- [ ] All 8 pages exist, share the same header/footer, and every nav link resolves correctly.
+- [ ] No cart, payment gateway, or account/sign-up system exists anywhere.
+- [ ] No form posts to a real endpoint; contact info uses `mailto:`/`tel:` links.
+- [ ] The 3 in-stock products show the crossfade hover effect; the 2 coming-soon products are visibly muted and non-interactive.
+- [ ] Every placeholder (address, phone, email, Takealot URL, logo, photography) is clearly marked, not presented as real.
+- [ ] Site is responsive from ~360px up, keyboard-navigable, and respects `prefers-reduced-motion`.
+- [ ] Color/type system matches §3 — no default cream+terracotta or dark+neon template look.
