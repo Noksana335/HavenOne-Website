@@ -15,9 +15,9 @@ export const SITE = {
   phoneLink: '+27844337232',
 
   /** Business address shown in the Privacy Policy. */
-  address: '[HAVEN ONE ADDRESS]',
+  address: '7 Anna Street, HazelPark, Germiston, 1401',
 
   /** Warranty periods shown in the FAQ, e.g. "6-month" and "12-month". */
-  warrantyPeriod: '[HAVEN ONE WARRANTY PERIOD]',
-  electricalWarrantyPeriod: '[ELECTRICAL WARRANTY PERIOD]',
+  warrantyPeriod: '12 Months',
+  electricalWarrantyPeriod: '12 Months',
 } as const;
