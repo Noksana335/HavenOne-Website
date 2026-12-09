@@ -30,13 +30,13 @@ const FAQ_ITEMS: FAQItem[] = [
     answer:
       'At this stage, Haven One products are only available within South Africa through Takealot. International shipping is not currently offered.',
     ,
-  },
+  }
   {
     question: 'What warranty do your products carry?',
     answer:
       `All Haven One products are covered by a ${SITE.warrantyPeriod} warranty against manufacturing defects. Electrical products such as the rechargeable light carry a ${SITE.electricalWarrantyPeriod} warranty. If a product is faulty within this period, please contact us directly at ${SITE.email} or log the issue through your Takealot order.`,
     ,
-  },
+  }
   {
     question: 'How do I know if a product is still in stock?',
     answer:
@@ -47,13 +47,13 @@ const FAQ_ITEMS: FAQItem[] = [
     answer:
       'At the moment, Takealot and Amazon are our only sales channels. We may expand to additional platforms in the future, but for now all purchases go through our Takealot & Amazon storefront.',
     ,
-  },
+  }
   {
     question: 'Are your products safe for use with South African power?',
     answer:
       'Yes. All Haven One electrical products are designed for South African power standards (230V, 50Hz) and use the standard three-pin Type M plug unless otherwise specified.',
    ,
-  },
+  }
 ];
 
 function FAQAccordionItem({ item, index }: { item: FAQItem; index: number }) {
