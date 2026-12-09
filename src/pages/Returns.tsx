@@ -45,7 +45,7 @@ export default function Returns() {
                 letterSpacing: '0.06em',
               }}
             >
-              PLACEHOLDER POLICY — Review and confirm all specifics before publishing
+              
             </p>
 
             <div className="space-y-10 text-base leading-loose" style={{ color: 'rgba(42,38,34,0.75)' }}>
@@ -84,7 +84,7 @@ export default function Returns() {
                 <p>
                   Takealot accepts returns within{' '}
                   <strong style={{ color: 'var(--charcoal-text)' }}>30 Days</strong>{' '}
-                  of delivery for unused items in their original packaging. Faulty or damaged items can be returned outside this window — please contact Takealot immediately if your order arrives damaged.
+                  of delivery for unused items in their original packaging. Faulty or damaged items can be returned outside this window; please contact Takealot immediately if your order arrives damaged.
                 </p>
 
               </div>
