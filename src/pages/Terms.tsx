@@ -43,7 +43,7 @@ export default function Terms() {
                 letterSpacing: '0.06em',
               }}
             >
-              TEMPLATE DOCUMENT — Review with a legal advisor before publishing. Governing law: South Africa.
+              Governing law: South Africa.
             </p>
 
             <div className="space-y-10 text-base leading-loose" style={{ color: 'rgba(42,38,34,0.75)' }}>
@@ -83,7 +83,7 @@ export default function Terms() {
                   Intellectual property
                 </h2>
                 <p>
-                  All content on this website — including text, photography, brand identity, product names, and design — is the intellectual property of Haven One unless otherwise stated. You may not reproduce, distribute, or use any content from this site without prior written permission.
+                  All content on this website — including text, photography, brand identity, product names, and design is the intellectual property of Haven One unless otherwise stated. You may not reproduce, distribute, or use any content from this site without prior written permission.
                 </p>
               </div>
 
@@ -158,7 +158,7 @@ export default function Terms() {
                   .
                 </p>
                 <p className="mt-4 text-sm" style={{ color: 'rgba(42,38,34,0.55)' }}>
-                  Last updated: 26 July 2026
+                  Last updated: 26 November 2026
                 </p>
               </div>
 
