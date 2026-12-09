@@ -43,7 +43,7 @@ export default function Privacy() {
                 letterSpacing: '0.06em',
               }}
             >
-              TEMPLATE POLICY — Review with a legal advisor and update before publishing. POPIA-aligned draft.
+              TEMPLATE POLICY — Review with a legal advisor and update before publishing. POPIA-aligned.
             </p>
 
             <div className="space-y-10 text-base leading-loose" style={{ color: 'rgba(42,38,34,0.75)' }}>
@@ -131,7 +131,7 @@ export default function Privacy() {
                   Changes to this policy
                 </h2>
                 <p>
-                  We may update this policy from time to time. Any updates will be published on this page. This policy was last reviewed on 26 July 2026.
+                  We may update this policy from time to time. Any updates will be published on this page. This policy was last reviewed on 26 November 2026.
                 </p>
               </div>
 
