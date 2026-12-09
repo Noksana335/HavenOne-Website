@@ -66,13 +66,13 @@ export default function About() {
                 style={{ color: 'rgba(42,38,34,0.72)' }}
               >
                 <p>
-                  Haven One was started in South Africa by people who noticed a gap in the everyday home market. Not in gadgets or decor — but in the simple, functional things you reach for on a cold evening, or when the power goes out, or when you want a cup of tea that's still warm an hour later.
+                  Haven One was started in South Africa by people who noticed a gap in the everyday home market. Not in gadgets or decor but in the simple, functional things you reach for on a cold evening, or when the power goes out, or when you want a cup of tea that's still warm an hour later.
                 </p>
                 <p>
                   We believe home comfort isn't about luxury. It's about reliability. A hot water bottle that doesn't leak. A flask that actually keeps your coffee hot until lunch. A light that holds its charge through load-shedding without needing to be babied.
                 </p>
                 <p>
-                  We're a small team, and we intend to stay that way. Every product we add to the range has to earn its place — it has to be something we'd genuinely want in our own homes before we'd offer it to yours.
+                  We're a small team, and we intend to stay that way. Every product we add to the range has to earn its place it has to be something we'd genuinely want in our own homes before we'd offer it to yours.
                 </p>
               </div>
             </div>
@@ -96,7 +96,7 @@ export default function About() {
                   className="text-base leading-loose"
                   style={{ color: 'rgba(42,38,34,0.72)' }}
                 >
-                  Quality without pretension. We're not trying to reinvent the hot water bottle — we're trying to make sure you never think twice about it.
+                  Quality without pretension. We're not trying to reinvent the hot water bottle we're trying to make sure you never think twice about it.
                 </p>
               </div>
 
@@ -119,7 +119,7 @@ export default function About() {
                   className="text-base leading-loose"
                   style={{ color: 'rgba(42,38,34,0.72)' }}
                 >
-                  We sell through Takealot because it's the most trusted marketplace in South Africa. Their logistics, returns process, and reach across the country mean we can focus on making good products — and our customers get the delivery and service reliability they expect.
+                  We sell through Takealot because it's the most trusted marketplace in South Africa. Their logistics, returns process, and reach across the country mean we can focus on making good products, and our customers get the delivery and service reliability they expect.
                 </p>
                 <a
                   href={SITE.takealotUrl}
@@ -155,7 +155,7 @@ export default function About() {
                   className="text-base leading-loose"
                   style={{ color: 'rgba(42,38,34,0.72)' }}
                 >
-                  Whether you're in Joburg or the Cape, our products are chosen with South African conditions in mind — cold Highveld winters, unpredictable electricity, and the simple pleasure of having everything you need for a good evening at home.
+                  Whether you're in Joburg or the Cape, our products are chosen with South African conditions in mind cold Highveld winters, unpredictable electricity, and the simple pleasure of having everything you need for a good evening at home.
                 </p>
               </div>
             </div>
