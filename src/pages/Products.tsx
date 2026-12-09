@@ -1,7 +1,9 @@
-import { AVAILABLE_PRODUCTS, COMING_SOON_PRODUCTS } from '@/data/products';
+import { PRODUCTS } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
+import TileWall from '@/components/TileWall';
 import SectionFade from '@/components/SectionFade';
 import { SITE } from '@/config/site';
+import { COPY } from '@/config/season';
 
 export default function Products() {
   return (
@@ -13,8 +15,8 @@ export default function Products() {
         aria-label="Products page header"
       >
         <div className="max-w-6xl mx-auto px-6">
-          <p className="label-eyebrow mb-4" style={{ color: 'var(--ember)' }}>
-            What We Make
+          <p className="label-eyebrow mb-4" style={{ color: 'var(--accent-on-ink)' }}>
+            {COPY.productsPage.eyebrow}
           </p>
           <h1
             className="font-display"
@@ -41,7 +43,7 @@ export default function Products() {
           <SectionFade>
             <div className="mb-14">
               <p className="label-eyebrow mb-3" style={{ color: 'var(--ember)' }}>
-                Available Now
+                {COPY.productsPage.availableEyebrow}
               </p>
               <h2
                 className="font-display"
@@ -52,13 +54,13 @@ export default function Products() {
                   fontWeight: 400,
                 }}
               >
-                In stock and ready to ship via Takealot.
+                {COPY.productsPage.availableTitle}
               </h2>
             </div>
           </SectionFade>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {AVAILABLE_PRODUCTS.map((product, i) => (
+            {PRODUCTS.map((product, i) => (
               <SectionFade key={product.id} delay={i * 100}>
                 <ProductCard product={product} />
               </SectionFade>
@@ -67,55 +69,8 @@ export default function Products() {
         </div>
       </section>
 
-      {/* Divider */}
-      <div
-        className="max-w-6xl mx-auto px-6"
-        style={{ backgroundColor: 'var(--parchment)' }}
-      >
-        <div
-          style={{
-            borderTop: '1px solid rgba(42,38,34,0.12)',
-          }}
-        />
-      </div>
-
-      {/* Coming Soon */}
-      <section
-        className="py-24"
-        style={{ backgroundColor: 'var(--parchment)' }}
-        aria-label="Coming soon products"
-        data-testid="section-coming-soon-products"
-      >
-        <div className="max-w-6xl mx-auto px-6">
-          <SectionFade>
-            <div className="mb-14">
-              <p className="label-eyebrow mb-3" style={{ color: 'var(--sage)' }}>
-                Coming Soon
-              </p>
-              <h2
-                className="font-display"
-                style={{
-                  fontFamily: "'Fraunces', Georgia, serif",
-                  color: 'var(--charcoal-text)',
-                  fontSize: 'clamp(1.6rem, 3.5vw, 2.4rem)',
-                  fontWeight: 400,
-                  opacity: 0.6,
-                }}
-              >
-                Still to come from Haven One.
-              </h2>
-            </div>
-          </SectionFade>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-2xl">
-            {COMING_SOON_PRODUCTS.map((product, i) => (
-              <SectionFade key={product.id} delay={i * 100}>
-                <ProductCard product={product} showButton={false} />
-              </SectionFade>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Tile wall + Instagram invite */}
+      <TileWall />
 
       {/* Takealot note */}
       <section
@@ -126,8 +81,8 @@ export default function Products() {
       >
         <div className="max-w-4xl mx-auto px-6 text-center">
           <SectionFade>
-            <p className="text-sm mb-6" style={{ color: 'rgba(42,38,34,0.6)' }}>
-              All Haven One products are sold exclusively through our Takealot storefront. Fast delivery, easy returns, all handled by South Africa's most trusted marketplace.
+            <p className="text-sm mb-6" style={{ color: 'rgba(var(--charcoal-rgb),0.6)' }}>
+              {COPY.productsPage.note}
             </p>
             <a
               href={SITE.takealotUrl}

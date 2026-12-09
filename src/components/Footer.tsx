@@ -1,5 +1,6 @@
 import { Link } from 'wouter';
 import { SITE } from '@/config/site';
+import { COPY } from '@/config/season';
 
 export default function Footer() {
   return (
@@ -19,14 +20,14 @@ export default function Footer() {
             >
               Haven One
             </p>
-            <p className="text-sm leading-relaxed" style={{ color: 'rgba(239,230,216,0.6)' }}>
-              South African home-comfort essentials. Every product built around the glow of an evening at home.
+            <p className="text-sm leading-relaxed" style={{ color: 'rgba(var(--parchment-rgb),0.6)' }}>
+              {COPY.footerTagline}
             </p>
           </div>
 
           {/* Pages */}
           <div>
-            <p className="label-eyebrow mb-4" style={{ color: 'var(--ember)' }}>Pages</p>
+            <p className="label-eyebrow mb-4" style={{ color: 'var(--accent-on-ink)' }}>Pages</p>
             <ul className="space-y-3">
               {[
                 { href: '/', label: 'Home' },
@@ -39,7 +40,7 @@ export default function Footer() {
                   <Link
                     href={href}
                     className="text-sm transition-colors duration-200 hover:opacity-100"
-                    style={{ color: 'rgba(239,230,216,0.65)' }}
+                    style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}
                     data-testid={`footer-link-${label.toLowerCase().replace(/\s+/g, '-')}`}
                   >
                     {label}
@@ -51,7 +52,7 @@ export default function Footer() {
 
           {/* Legal */}
           <div>
-            <p className="label-eyebrow mb-4" style={{ color: 'var(--ember)' }}>Legal</p>
+            <p className="label-eyebrow mb-4" style={{ color: 'var(--accent-on-ink)' }}>Legal</p>
             <ul className="space-y-3">
               {[
                 { href: '/returns', label: 'Returns & Exchanges' },
@@ -62,7 +63,7 @@ export default function Footer() {
                   <Link
                     href={href}
                     className="text-sm transition-colors duration-200 hover:opacity-100"
-                    style={{ color: 'rgba(239,230,216,0.65)' }}
+                    style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}
                     data-testid={`footer-link-${label.toLowerCase().replace(/\s+/g, '-')}`}
                   >
                     {label}
@@ -74,13 +75,13 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <p className="label-eyebrow mb-4" style={{ color: 'var(--ember)' }}>Get in Touch</p>
+            <p className="label-eyebrow mb-4" style={{ color: 'var(--accent-on-ink)' }}>Get in Touch</p>
             <ul className="space-y-3">
               <li>
                 <a
                   href={`mailto:${SITE.email}`}
                   className="text-sm transition-colors duration-200 hover:opacity-100"
-                  style={{ color: 'rgba(239,230,216,0.65)' }}
+                  style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}
                   data-testid="footer-link-email"
                 >
                   {SITE.email}
@@ -90,7 +91,7 @@ export default function Footer() {
                 <a
                   href={`tel:${SITE.phoneLink}`}
                   className="text-sm transition-colors duration-200 hover:opacity-100"
-                  style={{ color: 'rgba(239,230,216,0.65)' }}
+                  style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}
                   data-testid="footer-link-phone"
                 >
                   {SITE.phoneDisplay}
@@ -105,19 +106,19 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div style={{ borderTop: '1px solid rgba(239,230,216,0.12)' }} className="pt-8">
+        <div style={{ borderTop: '1px solid rgba(var(--parchment-rgb),0.12)' }} className="pt-8">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-            <p className="text-xs" style={{ color: 'rgba(239,230,216,0.4)' }}>
+            <p className="text-xs" style={{ color: 'rgba(var(--parchment-rgb),0.4)' }}>
               &copy; {new Date().getFullYear()} Haven One. All rights reserved.
             </p>
-            <p className="text-xs" style={{ color: 'rgba(239,230,216,0.4)' }}>
+            <p className="text-xs" style={{ color: 'rgba(var(--parchment-rgb),0.4)' }}>
               Products sold exclusively through{' '}
               <a
                 href={SITE.takealotUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline underline-offset-2 transition-opacity hover:opacity-80"
-                style={{ color: 'rgba(239,230,216,0.55)' }}
+                style={{ color: 'rgba(var(--parchment-rgb),0.55)' }}
                 data-testid="footer-link-takealot"
               >
                 our Takealot storefront

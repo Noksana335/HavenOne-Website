@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import SectionFade from '@/components/SectionFade';
 import { SITE } from '@/config/site';
+import { COPY } from '@/config/season';
 
 interface FAQItem {
   question: string;
@@ -8,7 +9,7 @@ interface FAQItem {
   note?: string;
 }
 
-const FAQ_ITEMS: FAQItem[] = [
+const BASE_FAQ_ITEMS: FAQItem[] = [
   {
     question: 'Where can I buy Haven One products?',
     answer:
@@ -52,12 +53,16 @@ const FAQ_ITEMS: FAQItem[] = [
   },
 ];
 
+const FAQ_ITEMS: FAQItem[] = COPY.seasonalFaq
+  ? [COPY.seasonalFaq, ...BASE_FAQ_ITEMS]
+  : BASE_FAQ_ITEMS;
+
 function FAQAccordionItem({ item, index }: { item: FAQItem; index: number }) {
   const [open, setOpen] = useState(false);
 
   return (
     <div
-      style={{ borderBottom: '1px solid rgba(42,38,34,0.1)' }}
+      style={{ borderBottom: '1px solid rgba(var(--charcoal-rgb),0.1)' }}
       data-testid={`faq-item-${index}`}
     >
       <button
@@ -95,7 +100,7 @@ function FAQAccordionItem({ item, index }: { item: FAQItem; index: number }) {
         >
           <p
             className="text-base leading-loose"
-            style={{ color: 'rgba(42,38,34,0.72)' }}
+            style={{ color: 'rgba(var(--charcoal-rgb),0.72)' }}
           >
             {item.answer}
           </p>
@@ -104,7 +109,7 @@ function FAQAccordionItem({ item, index }: { item: FAQItem; index: number }) {
               className="mt-3 text-xs"
               style={{
                 color: 'var(--ember)',
-                backgroundColor: 'rgba(201,124,75,0.08)',
+                backgroundColor: 'rgba(var(--ember-rgb),0.08)',
                 padding: '6px 10px',
                 borderRadius: '4px',
               }}
@@ -128,7 +133,7 @@ export default function FAQ() {
         aria-label="FAQ page header"
       >
         <div className="max-w-6xl mx-auto px-6">
-          <p className="label-eyebrow mb-4" style={{ color: 'var(--ember)' }}>
+          <p className="label-eyebrow mb-4" style={{ color: 'var(--accent-on-ink)' }}>
             Questions &amp; Answers
           </p>
           <h1
@@ -169,7 +174,7 @@ export default function FAQ() {
               <p className="label-eyebrow mb-3" style={{ color: 'var(--ember)' }}>
                 Still have a question?
               </p>
-              <p className="text-sm leading-relaxed mb-5" style={{ color: 'rgba(42,38,34,0.65)' }}>
+              <p className="text-sm leading-relaxed mb-5" style={{ color: 'rgba(var(--charcoal-rgb),0.65)' }}>
                 We're happy to help. Reach out and we'll get back to you within one business day.
               </p>
               <a

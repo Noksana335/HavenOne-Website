@@ -11,7 +11,7 @@ export default function Contact() {
         aria-label="Contact page header"
       >
         <div className="max-w-6xl mx-auto px-6">
-          <p className="label-eyebrow mb-4" style={{ color: 'var(--ember)' }}>
+          <p className="label-eyebrow mb-4" style={{ color: 'var(--accent-on-ink)' }}>
             Reach Out
           </p>
           <h1
@@ -40,7 +40,7 @@ export default function Contact() {
             <div>
               <p
                 className="text-base leading-loose mb-8"
-                style={{ color: 'rgba(42,38,34,0.72)' }}
+                style={{ color: 'rgba(var(--charcoal-rgb),0.72)' }}
               >
                 We're a small team and we aim to respond to all queries within one business day. For order-related queries — shipping, tracking, returns — please contact Takealot directly through your order page.
               </p>
@@ -57,13 +57,13 @@ export default function Contact() {
                   >
                     {SITE.email}
                   </a>
-                  <p className="text-sm mt-1" style={{ color: 'rgba(42,38,34,0.5)' }}>
+                  <p className="text-sm mt-1" style={{ color: 'rgba(var(--charcoal-rgb),0.5)' }}>
                     Best for product and general enquiries.
                   </p>
                 </div>
 
                 {/* Phone */}
-                <div style={{ borderTop: '1px solid rgba(42,38,34,0.1)' }} className="pt-8">
+                <div style={{ borderTop: '1px solid rgba(var(--charcoal-rgb),0.1)' }} className="pt-8">
                   <p className="label-eyebrow mb-2" style={{ color: 'var(--ember)' }}>Phone</p>
                   <a
                     href={`tel:${SITE.phoneLink}`}
@@ -73,13 +73,13 @@ export default function Contact() {
                   >
                     {SITE.phoneDisplay}
                   </a>
-                  <p className="text-sm mt-1" style={{ color: 'rgba(42,38,34,0.5)' }}>
+                  <p className="text-sm mt-1" style={{ color: 'rgba(var(--charcoal-rgb),0.5)' }}>
                     Monday to Friday, 9am – 5pm SAST.
                   </p>
                 </div>
 
                 {/* Location */}
-                <div style={{ borderTop: '1px solid rgba(42,38,34,0.1)' }} className="pt-8">
+                <div style={{ borderTop: '1px solid rgba(var(--charcoal-rgb),0.1)' }} className="pt-8">
                   <p className="label-eyebrow mb-2" style={{ color: 'var(--ember)' }}>Address</p>
                   <address
                     className="not-italic text-base leading-relaxed"
@@ -88,7 +88,7 @@ export default function Contact() {
                   >
                     7 Anna Street, HazelPark, Germiston, 1401
                   </address>
-                  <p className="text-sm mt-1" style={{ color: 'rgba(42,38,34,0.5)' }}>
+                  <p className="text-sm mt-1" style={{ color: 'rgba(var(--charcoal-rgb),0.5)' }}>
                     South Africa
                   </p>
                 </div>
@@ -106,12 +106,12 @@ export default function Contact() {
                   border: 'none',
                 }}
               >
-                <p className="label-eyebrow mb-3" style={{ color: 'var(--ember)' }}>
+                <p className="label-eyebrow mb-3" style={{ color: 'var(--accent-on-ink)' }}>
                   Order Queries
                 </p>
                 <p
                   className="text-sm leading-relaxed mb-5"
-                  style={{ color: 'rgba(239,230,216,0.65)' }}
+                  style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}
                 >
                   For questions about your order — tracking, delivery, or returns — please contact Takealot through your order page. They manage fulfilment for all Haven One purchases.
                 </p>
@@ -120,7 +120,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-sm font-medium transition-opacity hover:opacity-70"
-                  style={{ color: 'var(--ember)' }}
+                  style={{ color: 'var(--accent-on-ink)' }}
                   data-testid="link-contact-takealot"
                 >
                   Go to our Takealot storefront

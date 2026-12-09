@@ -78,6 +78,21 @@
   --sage: #7A8B76;
   --charcoal-text: #2A2622;
 
+  /* ── Seasonal extras (winter values; summer overrides further down) ── */
+  --sun: #E9B872;
+  /* Text/accent colour used on dark (ink) backgrounds */
+  --accent-on-ink: var(--ember);
+  /* Same colours as R, G, B — used for see-through tints, e.g. rgba(var(--charcoal-rgb), 0.7) */
+  --ink-rgb: 28, 43, 44;
+  --parchment-rgb: 239, 230, 216;
+  --paper-rgb: 250, 247, 241;
+  --ember-rgb: 201, 124, 75;
+  --charcoal-rgb: 42, 38, 34;
+  /* Background behind the Lumia-style tile wall */
+  --tile-bg: #111819;
+  /* Glow behind the home-page hero */
+  --hero-glow: radial-gradient(ellipse 70% 60% at 60% 55%, rgba(201, 124, 75, 0.13) 0%, transparent 70%);
+
   --button-outline: rgba(0, 0, 0, 0.1);
   --badge-outline: rgba(0, 0, 0, 0.05);
   --opaque-button-border-intensity: -8;
@@ -144,6 +159,40 @@
   --muted-border: hsl(var(--muted));
   --accent-border: hsl(var(--accent));
   --destructive-border: hsl(var(--destructive));
+}
+
+/* ─────────────────────────────────────────────────────────────
+   SUMMER / CHRISTMAS PALETTE
+   Switched on by SEASON = 'summer' in src/config/season.ts.
+   Deep Indian-Ocean teal, sun-bleached sand, sunset coral, gold.
+   ───────────────────────────────────────────────────────────── */
+:root[data-season='summer'] {
+  --ink: #0B4A57;            /* deep ocean teal — header, hero, footer */
+  --parchment: #FFF1DC;      /* sun-bleached sand — main background */
+  --paper: #FFFAF2;          /* sea-salt white — cards, alternate sections */
+  --ember: #C43D1E;          /* sunset coral — buttons, accents */
+  --sage: #1F8A7A;           /* seafoam */
+  --charcoal-text: #1B2A2F;  /* body text */
+  --sun: #F5B83D;            /* Christmas gold / summer sun */
+  --accent-on-ink: var(--sun);
+  --tile-bg: #062B33;         /* deeper sea — behind the tile wall */
+
+  --ink-rgb: 11, 74, 87;
+  --parchment-rgb: 255, 241, 220;
+  --paper-rgb: 255, 250, 242;
+  --ember-rgb: 196, 61, 30;
+  --charcoal-rgb: 27, 42, 47;
+
+  --hero-glow:
+    radial-gradient(circle at 86% 16%, rgba(255, 205, 110, 0.42) 0%, rgba(255, 205, 110, 0.12) 14%, transparent 30%),
+    radial-gradient(ellipse 90% 55% at 65% 105%, rgba(226, 92, 52, 0.32) 0%, transparent 62%);
+
+  /* Tailwind tokens to match */
+  --background: 36 100% 93%;
+  --foreground: 195 27% 15%;
+  --card: 37 100% 97%;
+  --primary: 11 74% 44%;
+  --ring: 11 74% 44%;
 }
 
 .dark {
@@ -384,4 +433,33 @@
   .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
     inset: -1px;
   }
+}
+
+/* ── Instagram invite framed by photo tiles (Lumia-style) ───── */
+.tile-rows {
+  /* square tiles on phones */
+  grid-auto-rows: calc((100vw - 6px) / 4);
+}
+@media (min-width: 1024px) {
+  /* square-ish tiles on desktop, capped so the block stays compact on big screens */
+  .tile-wall {
+    grid-auto-rows: min(calc((100vw - 22px) / 12), 118px);
+  }
+}
+/* Photos are muted so the invite in the middle gets the attention; they wake up on hover */
+.tile-photo img {
+  filter: saturate(0.6) brightness(0.85);
+  transition: filter 0.35s ease, transform 0.5s ease;
+}
+.tile-photo:hover img {
+  filter: saturate(1) brightness(1);
+  transform: scale(1.04);
+}
+/* The opening in the middle: plain page colour */
+.tile-invite {
+  background-color: var(--parchment);
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile-photo img { transition: none; }
+  .tile-photo:hover img { transform: none; }
 }

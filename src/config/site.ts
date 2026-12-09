@@ -20,4 +20,9 @@ export const SITE = {
   /** Warranty periods shown in the FAQ, e.g. "6-month" and "12-month". */
   warrantyPeriod: '12 Months',
   electricalWarrantyPeriod: '12 Months',
+
+
+  /** Your Instagram — used by the invite tile in the middle of the tile wall. */
+  instagramUrl: '[INSTAGRAM PROFILE URL]',
+  instagramHandle: '@[INSTAGRAM HANDLE]',
 } as const;

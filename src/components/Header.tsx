@@ -55,7 +55,7 @@ export default function Header() {
                 href={href}
                 className="label-eyebrow transition-colors duration-200"
                 style={{
-                  color: isActive ? 'var(--ember)' : 'var(--parchment)',
+                  color: isActive ? 'var(--accent-on-ink)' : 'var(--parchment)',
                   opacity: isActive ? 1 : 0.75,
                 }}
                 data-testid={`nav-link-${label.toLowerCase()}`}
@@ -103,7 +103,7 @@ export default function Header() {
       {menuOpen && (
         <nav
           className="md:hidden"
-          style={{ backgroundColor: 'var(--ink)', borderTop: '1px solid rgba(239,230,216,0.12)' }}
+          style={{ backgroundColor: 'var(--ink)', borderTop: '1px solid rgba(var(--parchment-rgb),0.12)' }}
           aria-label="Mobile navigation"
           data-testid="mobile-nav"
         >
@@ -116,7 +116,7 @@ export default function Header() {
                   href={href}
                   className="label-eyebrow text-sm"
                   style={{
-                    color: isActive ? 'var(--ember)' : 'var(--parchment)',
+                    color: isActive ? 'var(--accent-on-ink)' : 'var(--parchment)',
                     opacity: isActive ? 1 : 0.8,
                   }}
                   data-testid={`mobile-nav-link-${label.toLowerCase()}`}

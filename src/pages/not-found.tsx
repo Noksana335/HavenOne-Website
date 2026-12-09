@@ -1,4 +1,5 @@
 import { Link } from 'wouter';
+import { COPY } from '@/config/season';
 
 export default function NotFound() {
   return (
@@ -35,9 +36,9 @@ export default function NotFound() {
         </h1>
         <p
           className="text-base leading-relaxed mb-8"
-          style={{ color: 'rgba(42,38,34,0.6)' }}
+          style={{ color: 'rgba(var(--charcoal-rgb),0.6)' }}
         >
-          The page you're looking for has moved, or may never have existed. Let's get you back somewhere warm.
+          {COPY.notFoundLine}
         </p>
         <Link
           href="/"

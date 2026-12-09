@@ -10,7 +10,7 @@ export default function Privacy() {
         aria-label="Privacy policy header"
       >
         <div className="max-w-6xl mx-auto px-6">
-          <p className="label-eyebrow mb-4" style={{ color: 'var(--ember)' }}>
+          <p className="label-eyebrow mb-4" style={{ color: 'var(--accent-on-ink)' }}>
             Legal
           </p>
           <h1
@@ -37,7 +37,7 @@ export default function Privacy() {
             <p
               className="text-xs mb-10 inline-flex items-center gap-2 px-3 py-1.5 rounded"
               style={{
-                backgroundColor: 'rgba(201,124,75,0.1)',
+                backgroundColor: 'rgba(var(--ember-rgb),0.1)',
                 color: 'var(--ember)',
                 fontFamily: "'Inter', sans-serif",
                 letterSpacing: '0.06em',
@@ -46,7 +46,7 @@ export default function Privacy() {
               TEMPLATE POLICY — Review with a legal advisor and update before publishing. POPIA-aligned.
             </p>
 
-            <div className="space-y-10 text-base leading-loose" style={{ color: 'rgba(42,38,34,0.75)' }}>
+            <div className="space-y-10 text-base leading-loose" style={{ color: 'rgba(var(--charcoal-rgb),0.75)' }}>
 
               <div>
                 <h2
@@ -60,7 +60,7 @@ export default function Privacy() {
                 </p>
               </div>
 
-              <div style={{ borderTop: '1px solid rgba(42,38,34,0.1)' }} className="pt-10">
+              <div style={{ borderTop: '1px solid rgba(var(--charcoal-rgb),0.1)' }} className="pt-10">
                 <h2
                   className="font-display mb-4"
                   style={{ fontFamily: "'Fraunces', Georgia, serif", color: 'var(--charcoal-text)', fontSize: '1.4rem', fontWeight: 400 }}
@@ -75,7 +75,7 @@ export default function Privacy() {
                 </p>
               </div>
 
-              <div style={{ borderTop: '1px solid rgba(42,38,34,0.1)' }} className="pt-10">
+              <div style={{ borderTop: '1px solid rgba(var(--charcoal-rgb),0.1)' }} className="pt-10">
                 <h2
                   className="font-display mb-4"
                   style={{ fontFamily: "'Fraunces', Georgia, serif", color: 'var(--charcoal-text)', fontSize: '1.4rem', fontWeight: 400 }}
@@ -87,7 +87,7 @@ export default function Privacy() {
                 </p>
               </div>
 
-              <div style={{ borderTop: '1px solid rgba(42,38,34,0.1)' }} className="pt-10">
+              <div style={{ borderTop: '1px solid rgba(var(--charcoal-rgb),0.1)' }} className="pt-10">
                 <h2
                   className="font-display mb-4"
                   style={{ fontFamily: "'Fraunces', Georgia, serif", color: 'var(--charcoal-text)', fontSize: '1.4rem', fontWeight: 400 }}
@@ -99,7 +99,7 @@ export default function Privacy() {
                 </p>
               </div>
 
-              <div style={{ borderTop: '1px solid rgba(42,38,34,0.1)' }} className="pt-10">
+              <div style={{ borderTop: '1px solid rgba(var(--charcoal-rgb),0.1)' }} className="pt-10">
                 <h2
                   className="font-display mb-4"
                   style={{ fontFamily: "'Fraunces', Georgia, serif", color: 'var(--charcoal-text)', fontSize: '1.4rem', fontWeight: 400 }}
@@ -123,7 +123,7 @@ export default function Privacy() {
                 </p>
               </div>
 
-              <div style={{ borderTop: '1px solid rgba(42,38,34,0.1)' }} className="pt-10">
+              <div style={{ borderTop: '1px solid rgba(var(--charcoal-rgb),0.1)' }} className="pt-10">
                 <h2
                   className="font-display mb-4"
                   style={{ fontFamily: "'Fraunces', Georgia, serif", color: 'var(--charcoal-text)', fontSize: '1.4rem', fontWeight: 400 }}

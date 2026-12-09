@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Route, Switch, Router as WouterRouter, useLocation } from 'wouter';
 import Header from '@/components/Header';
+import SeasonBanner from '@/components/SeasonBanner';
 import Footer from '@/components/Footer';
 import Home from '@/pages/Home';
 import About from '@/pages/About';
@@ -24,6 +25,7 @@ function ScrollToTop() {
 function Layout({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex flex-col min-h-[100dvh]" style={{ backgroundColor: 'var(--parchment)' }}>
+      <SeasonBanner />
       <Header />
       <div className="flex-1">{children}</div>
       <Footer />
