@@ -50,7 +50,7 @@ export default function Home() {
               className="text-lg leading-relaxed mb-10 max-w-lg"
               style={{ color: 'rgba(239,230,216,0.7)' }}
             >
-              Haven One makes the small, warm things that make a house feel like home. Hot water bottles, flasks, rechargeable lights — built for the hours after dark.
+              Haven One makes the small, warm things that make a house feel like home. Hot water bottles, flasks, rechargeable lights built for the hours after dark.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
@@ -180,13 +180,13 @@ export default function Home() {
               className="text-base leading-loose max-w-2xl mx-auto mb-6"
               style={{ color: 'rgba(42,38,34,0.7)' }}
             >
-              We don't chase trend. We think about the moment you reach for a hot water bottle on a cold Tuesday night. The flask you pack for an early morning. The light you switch on when load-shedding hits. Those moments deserve products that simply work — and feel considered enough to belong in a home you care about.
+              We don't chase trend. We think about the moment you reach for a hot water bottle on a cold Tuesday night. The flask you pack for an early morning. The light you switch on when load-shedding hits. Those moments deserve products that simply work and feel considered enough to belong in a home you care about.
             </p>
             <p
               className="text-base leading-loose max-w-2xl mx-auto"
               style={{ color: 'rgba(42,38,34,0.7)' }}
             >
-              Haven One is a small South African brand. Our products are sold through Takealot — which means delivery, returns, and trust you already have.
+              Haven One is a small South African brand. Our products are sold through Takealot which means delivery, returns, and trust you already have.
             </p>
           </SectionFade>
         </div>
