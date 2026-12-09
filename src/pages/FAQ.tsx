@@ -17,8 +17,8 @@ const FAQ_ITEMS: FAQItem[] = [
   {
     question: 'Do you deliver across South Africa?',
     answer:
-      'Yes — delivery is handled entirely by Takealot and covers their full delivery network across South Africa. Delivery times and costs depend on your location and the option you select at checkout on Takealot. Typically, standard delivery takes 3–5 business days and express delivery is available in major centres.',
-    note: 'PLACEHOLDER — confirm delivery timeframes with Takealot',
+      'Yes!,  delivery is handled entirely by Takealot and covers their full delivery network across South Africa. Delivery times and costs depend on your location and the option you select at checkout on Takealot. Typically, standard delivery takes 3–5 business days and express delivery is available in major centres.',
+    note: 'Confirm your delivery timeframes with Takealot or Amazon',
   },
   {
     question: 'What is the returns process?',
@@ -29,13 +29,13 @@ const FAQ_ITEMS: FAQItem[] = [
     question: 'Do you ship internationally?',
     answer:
       'At this stage, Haven One products are only available within South Africa through Takealot. International shipping is not currently offered.',
-    note: 'PLACEHOLDER — update if this changes',
+    ,
   },
   {
     question: 'What warranty do your products carry?',
     answer:
       `All Haven One products are covered by a ${SITE.warrantyPeriod} warranty against manufacturing defects. Electrical products such as the rechargeable light carry a ${SITE.electricalWarrantyPeriod} warranty. If a product is faulty within this period, please contact us directly at ${SITE.email} or log the issue through your Takealot order.`,
-    note: 'PLACEHOLDER — confirm warranty periods before publishing',
+    ,
   },
   {
     question: 'How do I know if a product is still in stock?',
@@ -45,14 +45,14 @@ const FAQ_ITEMS: FAQItem[] = [
   {
     question: 'Can I buy your products anywhere else?',
     answer:
-      'At the moment, Takealot is our only sales channel. We may expand to additional platforms in the future, but for now all purchases go through our Takealot storefront.',
-    note: 'PLACEHOLDER — update if additional stockists are added',
+      'At the moment, Takealot and Amazon are our only sales channels. We may expand to additional platforms in the future, but for now all purchases go through our Takealot & Amazon storefront.',
+    ,
   },
   {
     question: 'Are your products safe for use with South African power?',
     answer:
       'Yes. All Haven One electrical products are designed for South African power standards (230V, 50Hz) and use the standard three-pin Type M plug unless otherwise specified.',
-    note: 'PLACEHOLDER — confirm electrical specs per product',
+   ,
   },
 ];
 
