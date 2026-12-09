@@ -84,7 +84,7 @@ export default function Returns() {
                 <p>
                   Takealot accepts returns within{' '}
                   <strong style={{ color: 'var(--charcoal-text)' }}>30 Days</strong>{' '}
-                  of delivery for unused items in their original packaging. Faulty or damaged items can be returned outside this window; please contact Takealot immediately if your order arrives damaged.
+                  of delivery for unused items in their original packaging. Faulty or damaged items can be returned outside this window, please contact Takealot immediately if your order arrives damaged.
                 </p>
 
               </div>
